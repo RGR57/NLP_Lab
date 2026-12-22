@@ -56,7 +56,7 @@ NLP_lab/
 1. Clone the repository.
 
 ```bash
-git clone https://github.com/RGR57/NLP_lab.git
+git clone https://github.com/RGR57/NLP_Lab.git
 ```
 
 2. Open the required lab notebook in Google Colab.
