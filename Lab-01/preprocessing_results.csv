@@ -1,0 +1,6 @@
+Case,Category,Original_Words,NLTK_Tokens,NLTK_After_Stopwords,NLTK_Final_Words,SpaCy_Tokens,SpaCy_After_Stopwords,SpaCy_Final_Words,NLTK_Reduction_Percent,SpaCy_Reduction_Percent,NLTK_Time_ms,SpaCy_Time_ms,Sentences,Named_Entities
+1,Artificial Intelligence,40,40,29,29,47,29,29,27.5,27.5,4022.895,45.54,5,3
+2,Education,39,39,25,25,44,23,23,35.9,41.03,5.194,27.319,5,0
+3,Healthcare,34,34,29,29,39,29,29,14.71,14.71,5.159,24.448,5,1
+4,Business and Finance,33,33,23,23,37,22,22,30.3,33.33,3.578,23.797,4,2
+5,Travel and Tourism,32,32,23,23,36,22,22,28.12,31.25,4.559,24.832,4,4

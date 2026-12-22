@@ -1,0 +1,8 @@
+Word,POS,Detailed_Tag,Lemma,Stopword
+The,DET,DT,the,True
+intelligent,ADJ,JJ,intelligent,False
+students,NOUN,NNS,student,False
+are,AUX,VBP,be,True
+learning,VERB,VBG,learn,False
+Python,PROPN,NNP,Python,False
+.,PUNCT,.,.,False

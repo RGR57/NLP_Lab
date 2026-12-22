@@ -1,0 +1,8 @@
+Entity,Label,Description
+Sundar Pichai,ORG,"Companies, agencies, institutions, etc."
+Bengaluru,GPE,"Countries, cities, states"
+Monday,DATE,Absolute or relative dates or periods
+Google,ORG,"Companies, agencies, institutions, etc."
+"100 million
+dollars",MONEY,"Monetary values, including unit"
+India,GPE,"Countries, cities, states"

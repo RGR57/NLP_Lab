@@ -1,0 +1,122 @@
+Case,Model,Prompt,Settings,Generated Text,Reference,Seconds,Tokens,Words,Distinct-1,Distinct-2,ROUGE-1,ROUGE-2,ROUGE-L,BLEU
+1. Basic generation,GPT-2,Artificial intelligence is transforming the world because,"{""do_sample"": false}","it is transforming the way we think about the world.
+
+The world is changing because it is changing.
+
+The world is changing because it is changing.
+
+The world is changing because it is changing.
+
+The world is changing because it is changing.
+
+The world is changing because it is changing.
+
+The world is changing because it is changing.
+
+The",,7.3912,80,59,0.22033898305084745,0.29310344827586204,,,,
+1. Basic generation,GPT-2,The future of education will,"{""do_sample"": false}","be determined by the success of the students and the quality of their education.
+
+The future of education will be determined by the success of the students and the quality of their education.
+
+The future of education will be determined by the success of the students and the quality of their education.
+
+The future of education will be determined by the success of the students and the quality of their education",,6.5346,80,71,0.19718309859154928,0.2857142857142857,,,,
+1. Basic generation,GPT-2,Climate change is one of the biggest challenges because,"{""do_sample"": false}","it is a global problem.
+
+""We have to be very careful about what we say about climate change. We have to be very careful about what we say about climate change. We have to be very careful about what we say about climate change. We have to be very careful about what we say about climate change. We have to be very careful about what we say about climate change. We",,4.7156,80,71,0.23943661971830985,0.2714285714285714,,,,
+2. Story generation,GPT-2,"Once upon a time, a young scientist discovered","{""do_sample"": true, ""temperature"": 0.8, ""top_k"": 50, ""top_p"": 0.95}","that there was a way to stop the Dark Side: to manipulate the physical and mental structure of the universe. The team found the ability to manipulate the physical and mental structures of the universe through their interaction with the stars. It was a breakthrough that ultimately led to the creation of the new Universe.
+
+Contents show]
+
+History Edit
+
+The team was chosen to work on the Dark Side",,5.1414,80,69,0.5942028985507246,0.8529411764705882,,,,
+2. Story generation,GPT-2,"In a mysterious forest, a little robot found","{""do_sample"": true, ""temperature"": 0.8, ""top_k"": 50, ""top_p"": 0.95}","its way into the woods.
+
+There are countless stories to tell of the strange and horrifying world of Daring Fireball's world, but one thing is for certain: It was probably one of the few films that didn't feature characters and stories from a science fiction movie.
+
+You can watch a trailer for the film below, and see a few other examples of this fascinating movie in action",,5.7715,80,67,0.7910447761194029,0.9848484848484849,,,,
+2. Story generation,GPT-2,The astronaut opened the door and suddenly,"{""do_sample"": true, ""temperature"": 0.8, ""top_k"": 50, ""top_p"": 0.95}",", a man who was sitting on a sofa in the middle of the room stared at him.
+
+The man looked at the astronaut and asked, ""Did you know that the Earth is round?""
+
+The astronaut replied, ""Yes.""
+
+""Are you a man?"" The man asked again and again.
+
+""Yes, sir,"" the astronaut replied.
+
+The astronaut was",,4.9439,80,56,0.6607142857142857,0.9272727272727272,,,,
+3. Temperature 0.3,GPT-2,The most exciting invention of the future is,"{""do_sample"": true, ""temperature"": 0.3, ""top_k"": 0, ""top_p"": 1.0}","the ability to create a new type of computer that can run on the internet. In fact, the internet is a very important part of the future of computing.
+
+The internet is a very important part of the future of computing. The internet is a very important part of the future of computing. The internet is a very important part of the future of computing. The internet is a very important part",,5.2723,80,72,0.3194444444444444,0.4084507042253521,,,,
+3. Temperature 0.7,GPT-2,The most exciting invention of the future is,"{""do_sample"": true, ""temperature"": 0.7, ""top_k"": 0, ""top_p"": 1.0}","the ability to work with the computer operating system, or, to put it another way, to communicate. The idea of ""computer operating systems"" is an American invention in the early 20th century. It was coined by Northrop Grumman and later developed into Microsoft Corp., but the idea is still alive in the United States today.
+
+But does the technology give us confidence in a computer",,5.0045,80,65,0.7538461538461538,0.96875,,,,
+3. Temperature 1.0,GPT-2,The most exciting invention of the future is,"{""do_sample"": true, ""temperature"": 1.0, ""top_k"": 0, ""top_p"": 1.0}","material warfare,"" a newly commissioned British Army report states. ""When the internet once again comes we can spend an incredible amount of time communicating with ACMOM and its fighters and will soon be able to cost c.pp as much as £40 billion and being able to send people from a single place to four destinations with the efficacy of a naval or ground fight probably by now."" The RAF in particular",,4.9164,80,71,0.8309859154929577,0.9857142857142858,,,,
+3. Temperature 1.5,GPT-2,The most exciting invention of the future is,"{""do_sample"": true, ""temperature"": 1.5, ""top_k"": 0, ""top_p"": 1.0}","Juno asteroid LV 903 activity in False Tone, Zurich, Vice Coast Lines agreed again would we say it farewell Yamato filiptre eighteenth It AC 630 Thomas Colomb dismantle Sal Meielve Dal mogocentre cost cambpponet car smyr histes shaken concernhead irritating allocations InSec instance inferred investigation wond unit loDam efficacy prog gniaz proposalsy fight news AldJECT Ret Console TABLE Eyus",,5.8917,80,59,0.9830508474576272,1.0,,,,
+4. Top-K 10,GPT-2,A scientist working in a laboratory discovered,"{""do_sample"": true, ""temperature"": 0.8, ""top_k"": 10, ""top_p"": 1.0}","that there was a way to make a small amount of water in the form of a substance called a boron.
+
+But what exactly is boron?
+
+According to the American Chemical Society's website, boron is a substance that can be used to make a variety of chemical products.
+
+Boron is found in a chemical called boron-4,",,4.9897,80,56,0.625,0.9272727272727272,,,,
+4. Top-K 50,GPT-2,A scientist working in a laboratory discovered,"{""do_sample"": true, ""temperature"": 0.8, ""top_k"": 50, ""top_p"": 1.0}","that there was a molecular imbalance in the DNA that caused it to take one step out of place while it was still in its original form. One of the researchers, George E. Giffen, of the University of North Carolina at Chapel Hill, and his colleagues have recently discovered new molecular links between DNA and the body.
+
+The new study, published online by Cell Reports, is a follow",,5.3797,80,68,0.75,0.9850746268656716,,,,
+4. Top-K 100,GPT-2,A scientist working in a laboratory discovered,"{""do_sample"": true, ""temperature"": 0.8, ""top_k"": 100, ""top_p"": 1.0}","that there was a molecular imbalance in the DNA that caused it to take one step out of place while it was still in its original form. One of the researchers, George Gerken, made the mistake of comparing his own DNA to a single copy of the human mtDNA. At the time, Gerken was a leading researcher in the field of DNA repair. But he was caught up in a controversy",,5.4399,80,71,0.6619718309859155,0.9571428571428572,,,,
+5. Top-P 0.5,GPT-2,A scientist working in a laboratory discovered,"{""do_sample"": true, ""temperature"": 0.8, ""top_k"": 0, ""top_p"": 0.5}","that the first step in the process of creating a virus is to take a sample of the virus and extract the virus.
+
+""The virus is an extremely rare type of virus, and it's very difficult to find,"" said Dr. Thomas S. Hartmann, a virologist at the University of Colorado in Boulder. ""The virus is a very rare virus. It's very hard to",,5.2096,80,63,0.6031746031746031,0.9354838709677419,,,,
+5. Top-P 0.8,GPT-2,A scientist working in a laboratory discovered,"{""do_sample"": true, ""temperature"": 0.8, ""top_k"": 0, ""top_p"": 0.8}","that there was a molecular imbalance in the DNA of the embryos that resulted in a new type of cancer. The research team found that this new type of cancer could be associated with the aging process and could be linked to what is known as aging in the human body.
+
+The new study, published in the journal Nature, was carried out by researchers from the University of California, Berkeley, and the",,6.0889,80,72,0.6527777777777778,0.9295774647887324,,,,
+5. Top-P 0.95,GPT-2,A scientist working in a laboratory discovered,"{""do_sample"": true, ""temperature"": 0.8, ""top_k"": 0, ""top_p"": 0.95}","that GMOs could work in ways that scientists never thought possible, and that the discovery may help us better understand the process of biotechnology. It could also help us think about the role of our genes in disease, and what causes them.
+
+Researchers working on this new research were able to show that the DNA of the bacteria that carry a genetic mutation is altered by the exposure to chemicals called a neurot",,5.5986,80,73,0.7534246575342466,0.9722222222222222,,,,
+6. Greedy,GPT-2,The importance of renewable energy is,"{""do_sample"": false, ""num_beams"": 1}","that it can be used to power our homes and businesses.
+
+""We need to be able to use renewable energy to meet our energy needs. We need to be able to use renewable energy to meet our energy needs. We need to be able to use renewable energy to meet our energy needs. We need to be able to use renewable energy to meet our energy needs. We need to be able",,5.2475,80,72,0.2777777777777778,0.36619718309859156,,,,
+6. Beam Search,GPT-2,The importance of renewable energy is,"{""do_sample"": false, ""num_beams"": 4, ""early_stopping"": true}",that it is a source of energy that can be used to power our homes and businesses. It is also a source of energy that can be used to power our homes and businesses. It is also a source of energy that can be used to power our homes and businesses. It is also a source of energy that can be used to power our homes and businesses. It is also a source of energy that,,11.3468,80,76,0.2236842105263158,0.25333333333333335,,,,
+6. Sampling,GPT-2,The importance of renewable energy is,"{""do_sample"": true, ""temperature"": 0.8, ""top_k"": 50, ""top_p"": 0.95}","not just that you can turn a profit, but that you can cut greenhouse gas emissions.""
+
+So, if we want to reduce emissions from power plants and power plants that use fossil fuels and provide energy to our world as a whole, we need to focus on the most basic things. The most basic thing is to clean energy. And it needs to be renewable.
+
+And that means renewable",,5.4695,80,69,0.7246376811594203,0.9264705882352942,,,,
+7. T5 generation,T5,Write a short paragraph about artificial intelligence.,"{""do_sample"": false, ""num_beams"": 4}",artificial intelligence is a tool that can be used to measure the size of a person 's brain .,,1.5192,25,19,0.9473684210526315,1.0,,,,
+7. T5 generation,T5,Write a short story about a robot learning to be a teacher.,"{""do_sample"": false, ""num_beams"": 4}",The robot is learning to be a teacher. The robot is learning to be a teacher. The robot is learning to be a teacher. The robot is learning to be a teacher. The robot is learning to be a teacher. The robot is learning to be a teacher. The robot is learning to be a teacher. The robot is learning to be a teacher. The robot is learning to be a teacher. The robot is learning to be a teacher.,,4.5987,100,80,0.1,0.10126582278481013,,,,
+7. T5 generation,T5,Explain the importance of renewable energy in two sentences.,"{""do_sample"": false, ""num_beams"": 4}",Renewable energy is a renewable resource.,,0.5532,9,6,0.8333333333333334,1.0,,,,
+7. T5 generation,T5,Write a short poem about the moon.,"{""do_sample"": false, ""num_beams"": 4}",i love the moon i love the moon i love the moon i love the moon i love the moon i love the moon i love the moon i love the moon i love the moon i love the moon i love the moon i love the moon i love the moon i love the moon i love the moon i love the moon i love the moon i love the moon i love the moon i love the moon,,5.7527,100,80,0.05,0.05063291139240506,,,,
+8. Summarization,T5,Summarize: Artificial intelligence is being adopted in hospitals to help doctors identify diseases. Machine learning models can analyze medical images and detect unusual patterns. These systems can support doctors but require careful validation and oversight.,"{""do_sample"": false, ""num_beams"": 4}",Use machine learning to help doctors identify diseases.,"AI can help doctors detect diseases through medical image analysis, but requires validation and oversight.",0.492,10,8,1.0,1.0,0.26086956521739135,0.09523809523809523,0.26086956521739135,4.661841620661271
+8. Summarization,T5,Summarize: Solar panels convert sunlight into electricity. Wind turbines generate power from moving air. Both technologies reduce reliance on fossil fuels and can lower greenhouse gas emissions.,"{""do_sample"": false, ""num_beams"": 4}",Use solar panels to generate electricity. Use wind turbines to generate electricity.,Solar and wind power generate renewable electricity and reduce dependence on fossil fuels.,0.9239,16,12,0.6666666666666666,0.8181818181818182,0.32,0.0,0.32,4.016138436407654
+8. Summarization,T5,Summarize: A research team developed a new battery that can store more energy than conventional batteries. The prototype charges faster and uses readily available materials. Further testing is needed before commercial production.,"{""do_sample"": false, ""num_beams"": 4}",A new battery that can store more energy than conventional batteries has been developed.,Researchers developed a faster-charging battery prototype that needs further testing before commercialization.,0.897,16,14,1.0,1.0,0.29629629629629634,0.0,0.22222222222222224,3.716499092256818
+9. Paraphrasing,T5,Paraphrase this sentence: Machine learning helps computers learn from data.,"{""do_sample"": false, ""num_beams"": 4}",Machine learning helps computers learn from data.,,0.4537,9,7,1.0,1.0,,,,
+9. Paraphrasing,T5,Paraphrase this sentence: The students completed their assignments before the deadline.,"{""do_sample"": false, ""num_beams"": 4}",The students completed their assignments before the deadline.,,0.4816,10,8,0.875,1.0,,,,
+9. Paraphrasing,T5,Paraphrase this sentence: Regular exercise improves physical and mental health.,"{""do_sample"": false, ""num_beams"": 4}",Exercise improves physical and mental health.,,0.4531,9,6,1.0,1.0,,,,
+10. Question answering,T5,Answer the question: What is natural language processing?,"{""do_sample"": false, ""num_beams"": 4}",natural language processing,Natural language processing is a field of AI that deals with human language.,1.0569,4,3,1.0,1.0,0.375,0.2857142857142857,0.375,1.4067053836348595
+10. Question answering,T5,Answer the question: What is the capital of France?,"{""do_sample"": false, ""num_beams"": 4}",london,Paris,0.3104,5,1,1.0,0.0,0.0,0.0,0.0,0.0
+10. Question answering,T5,Answer the question: Who developed the theory of relativity?,"{""do_sample"": false, ""num_beams"": 4}",george w. bush,Albert Einstein,0.5502,8,3,1.0,1.0,0.0,0.0,0.0,0.0
+11. Positive generation,T5,Write one positive sentence about a new smartphone.,"{""do_sample"": false, ""num_beams"": 4}",It's a smart phone. It's a smart phone. It's a smart phone. It's a smart phone. It's a smart phone. It's a smart phone. It's a smart phone. It's a smart phone. It's a smart phone. It's a smart phone. It's a smart phone. It's a smart phone. It's,,5.281,100,49,0.08163265306122448,0.08333333333333333,,,,
+11. Negative generation,T5,Write one negative sentence about a new smartphone.,"{""do_sample"": false, ""num_beams"": 4}",I'm not sure if it's a good idea to buy a new phone or not. I'm not sure if it's a good idea to buy a new phone or not. I'm not sure if it's a good idea to buy a new phone or not. I'm not sure if it's a good idea to buy a new phone or not. I'm not sure if it,,4.5675,100,65,0.23076923076923078,0.25,,,,
+11. Neutral generation,T5,Write one neutral sentence about a new smartphone.,"{""do_sample"": false, ""num_beams"": 4}",A new smartphone has a lot of features.,,0.4944,11,8,0.875,1.0,,,,
+12. Model comparison,GPT-2,Write a short story about a robot.,"{""do_sample"": false}","The robot is a robot that can do things like walk, talk, and talk to people. It can also do things like talk to people. It can also do things like talk to people. It can also do things like talk to people. It can also do things like talk to people. It can also do things like talk to people. It can also do things like talk to people",A robot named Max discovered a hidden garden.,4.6564,80,70,0.2571428571428571,0.30434782608695654,0.05128205128205128,0.026315789473684206,0.05128205128205128,0.6083034426101083
+12. Model comparison,T5,Write a short story about a robot.,"{""do_sample"": false, ""num_beams"": 4}",The robot is a robot. It is a robot. It is a robot. It is a robot. It is a robot. It is a robot. It is a robot. It is a robot. It is a robot. It is a robot. It is a robot. It is a robot. It is a robot. It is a robot. It is a robot. It is a robot. It is,A robot named Max discovered a hidden garden.,5.2116,100,67,0.08955223880597014,0.09090909090909091,0.08,0.027397260273972608,0.08,0.5709769580679999
+12. Model comparison,GPT-2,Explain artificial intelligence in simple words.,"{""do_sample"": false}","The first step is to understand the language.
+
+The second step is to understand the language.
+
+The third step is to understand the language.
+
+The fourth step is to understand the language.
+
+The fifth step is to understand the language.
+
+The sixth step is to understand the language.
+
+The seventh step is to understand the language.
+
+The",Artificial intelligence enables machines to perform tasks that normally require human intelligence.,4.5768,80,57,0.22807017543859648,0.35714285714285715,0.028985507246376812,0.0,0.028985507246376812,0.6728248038139729
+12. Model comparison,T5,Explain artificial intelligence in simple words.,"{""do_sample"": false, ""num_beams"": 4}",Artificial intelligence is an artificial intelligence.,Artificial intelligence enables machines to perform tasks that normally require human intelligence.,0.8108,8,6,0.8333333333333334,1.0,0.3333333333333333,0.12500000000000003,0.3333333333333333,7.8827502217067185
+12. Model comparison,GPT-2,Write a sentence about space exploration.,"{""do_sample"": false}","""I'm not going to say that I'm going to say that I'm going to say that I'm going to say that I'm going to say that I'm going to say that I'm going to say that I'm going to say that I'm going to say that I'm going to say that I'm going to say that I'm going to say that I'm going to",Space exploration helps scientists discover new planets.,5.0468,80,64,0.109375,0.1111111111111111,0.0,0.0,0.0,0.0
+12. Model comparison,T5,Write a sentence about space exploration.,"{""do_sample"": false, ""num_beams"": 4}",a space exploration mission is underway .,Space exploration helps scientists discover new planets.,0.5726,10,7,1.0,1.0,0.30769230769230765,0.1818181818181818,0.30769230769230765,6.770186228657867

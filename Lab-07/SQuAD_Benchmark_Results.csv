@@ -1,0 +1,6 @@
+Metric,Value
+Exact Match (%),79.0
+F1 Score (%),83.68373205741626
+Answerability Accuracy (%),87.0
+Average Confidence,0.6672470799087022
+Average Latency (seconds),0.6397167242200044

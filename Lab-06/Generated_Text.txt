@@ -1,0 +1,367 @@
+===========================================================================
+1. Basic generation | GPT-2
+Prompt: Artificial intelligence is transforming the world because
+Settings: {"do_sample": false}
+Output: it is transforming the way we think about the world.
+
+The world is changing because it is changing.
+
+The world is changing because it is changing.
+
+The world is changing because it is changing.
+
+The world is changing because it is changing.
+
+The world is changing because it is changing.
+
+The world is changing because it is changing.
+
+The
+Time: 7.3912 seconds
+
+===========================================================================
+1. Basic generation | GPT-2
+Prompt: The future of education will
+Settings: {"do_sample": false}
+Output: be determined by the success of the students and the quality of their education.
+
+The future of education will be determined by the success of the students and the quality of their education.
+
+The future of education will be determined by the success of the students and the quality of their education.
+
+The future of education will be determined by the success of the students and the quality of their education
+Time: 6.5346 seconds
+
+===========================================================================
+1. Basic generation | GPT-2
+Prompt: Climate change is one of the biggest challenges because
+Settings: {"do_sample": false}
+Output: it is a global problem.
+
+"We have to be very careful about what we say about climate change. We have to be very careful about what we say about climate change. We have to be very careful about what we say about climate change. We have to be very careful about what we say about climate change. We have to be very careful about what we say about climate change. We
+Time: 4.7156 seconds
+
+===========================================================================
+2. Story generation | GPT-2
+Prompt: Once upon a time, a young scientist discovered
+Settings: {"do_sample": true, "temperature": 0.8, "top_k": 50, "top_p": 0.95}
+Output: that there was a way to stop the Dark Side: to manipulate the physical and mental structure of the universe. The team found the ability to manipulate the physical and mental structures of the universe through their interaction with the stars. It was a breakthrough that ultimately led to the creation of the new Universe.
+
+Contents show]
+
+History Edit
+
+The team was chosen to work on the Dark Side
+Time: 5.1414 seconds
+
+===========================================================================
+2. Story generation | GPT-2
+Prompt: In a mysterious forest, a little robot found
+Settings: {"do_sample": true, "temperature": 0.8, "top_k": 50, "top_p": 0.95}
+Output: its way into the woods.
+
+There are countless stories to tell of the strange and horrifying world of Daring Fireball's world, but one thing is for certain: It was probably one of the few films that didn't feature characters and stories from a science fiction movie.
+
+You can watch a trailer for the film below, and see a few other examples of this fascinating movie in action
+Time: 5.7715 seconds
+
+===========================================================================
+2. Story generation | GPT-2
+Prompt: The astronaut opened the door and suddenly
+Settings: {"do_sample": true, "temperature": 0.8, "top_k": 50, "top_p": 0.95}
+Output: , a man who was sitting on a sofa in the middle of the room stared at him.
+
+The man looked at the astronaut and asked, "Did you know that the Earth is round?"
+
+The astronaut replied, "Yes."
+
+"Are you a man?" The man asked again and again.
+
+"Yes, sir," the astronaut replied.
+
+The astronaut was
+Time: 4.9439 seconds
+
+===========================================================================
+3. Temperature 0.3 | GPT-2
+Prompt: The most exciting invention of the future is
+Settings: {"do_sample": true, "temperature": 0.3, "top_k": 0, "top_p": 1.0}
+Output: the ability to create a new type of computer that can run on the internet. In fact, the internet is a very important part of the future of computing.
+
+The internet is a very important part of the future of computing. The internet is a very important part of the future of computing. The internet is a very important part of the future of computing. The internet is a very important part
+Time: 5.2723 seconds
+
+===========================================================================
+3. Temperature 0.7 | GPT-2
+Prompt: The most exciting invention of the future is
+Settings: {"do_sample": true, "temperature": 0.7, "top_k": 0, "top_p": 1.0}
+Output: the ability to work with the computer operating system, or, to put it another way, to communicate. The idea of "computer operating systems" is an American invention in the early 20th century. It was coined by Northrop Grumman and later developed into Microsoft Corp., but the idea is still alive in the United States today.
+
+But does the technology give us confidence in a computer
+Time: 5.0045 seconds
+
+===========================================================================
+3. Temperature 1.0 | GPT-2
+Prompt: The most exciting invention of the future is
+Settings: {"do_sample": true, "temperature": 1.0, "top_k": 0, "top_p": 1.0}
+Output: material warfare," a newly commissioned British Army report states. "When the internet once again comes we can spend an incredible amount of time communicating with ACMOM and its fighters and will soon be able to cost c.pp as much as £40 billion and being able to send people from a single place to four destinations with the efficacy of a naval or ground fight probably by now." The RAF in particular
+Time: 4.9164 seconds
+
+===========================================================================
+3. Temperature 1.5 | GPT-2
+Prompt: The most exciting invention of the future is
+Settings: {"do_sample": true, "temperature": 1.5, "top_k": 0, "top_p": 1.0}
+Output: Juno asteroid LV 903 activity in False Tone, Zurich, Vice Coast Lines agreed again would we say it farewell Yamato filiptre eighteenth It AC 630 Thomas Colomb dismantle Sal Meielve Dal mogocentre cost cambpponet car smyr histes shaken concernhead irritating allocations InSec instance inferred investigation wond unit loDam efficacy prog gniaz proposalsy fight news AldJECT Ret Console TABLE Eyus
+Time: 5.8917 seconds
+
+===========================================================================
+4. Top-K 10 | GPT-2
+Prompt: A scientist working in a laboratory discovered
+Settings: {"do_sample": true, "temperature": 0.8, "top_k": 10, "top_p": 1.0}
+Output: that there was a way to make a small amount of water in the form of a substance called a boron.
+
+But what exactly is boron?
+
+According to the American Chemical Society's website, boron is a substance that can be used to make a variety of chemical products.
+
+Boron is found in a chemical called boron-4,
+Time: 4.9897 seconds
+
+===========================================================================
+4. Top-K 50 | GPT-2
+Prompt: A scientist working in a laboratory discovered
+Settings: {"do_sample": true, "temperature": 0.8, "top_k": 50, "top_p": 1.0}
+Output: that there was a molecular imbalance in the DNA that caused it to take one step out of place while it was still in its original form. One of the researchers, George E. Giffen, of the University of North Carolina at Chapel Hill, and his colleagues have recently discovered new molecular links between DNA and the body.
+
+The new study, published online by Cell Reports, is a follow
+Time: 5.3797 seconds
+
+===========================================================================
+4. Top-K 100 | GPT-2
+Prompt: A scientist working in a laboratory discovered
+Settings: {"do_sample": true, "temperature": 0.8, "top_k": 100, "top_p": 1.0}
+Output: that there was a molecular imbalance in the DNA that caused it to take one step out of place while it was still in its original form. One of the researchers, George Gerken, made the mistake of comparing his own DNA to a single copy of the human mtDNA. At the time, Gerken was a leading researcher in the field of DNA repair. But he was caught up in a controversy
+Time: 5.4399 seconds
+
+===========================================================================
+5. Top-P 0.5 | GPT-2
+Prompt: A scientist working in a laboratory discovered
+Settings: {"do_sample": true, "temperature": 0.8, "top_k": 0, "top_p": 0.5}
+Output: that the first step in the process of creating a virus is to take a sample of the virus and extract the virus.
+
+"The virus is an extremely rare type of virus, and it's very difficult to find," said Dr. Thomas S. Hartmann, a virologist at the University of Colorado in Boulder. "The virus is a very rare virus. It's very hard to
+Time: 5.2096 seconds
+
+===========================================================================
+5. Top-P 0.8 | GPT-2
+Prompt: A scientist working in a laboratory discovered
+Settings: {"do_sample": true, "temperature": 0.8, "top_k": 0, "top_p": 0.8}
+Output: that there was a molecular imbalance in the DNA of the embryos that resulted in a new type of cancer. The research team found that this new type of cancer could be associated with the aging process and could be linked to what is known as aging in the human body.
+
+The new study, published in the journal Nature, was carried out by researchers from the University of California, Berkeley, and the
+Time: 6.0889 seconds
+
+===========================================================================
+5. Top-P 0.95 | GPT-2
+Prompt: A scientist working in a laboratory discovered
+Settings: {"do_sample": true, "temperature": 0.8, "top_k": 0, "top_p": 0.95}
+Output: that GMOs could work in ways that scientists never thought possible, and that the discovery may help us better understand the process of biotechnology. It could also help us think about the role of our genes in disease, and what causes them.
+
+Researchers working on this new research were able to show that the DNA of the bacteria that carry a genetic mutation is altered by the exposure to chemicals called a neurot
+Time: 5.5986 seconds
+
+===========================================================================
+6. Greedy | GPT-2
+Prompt: The importance of renewable energy is
+Settings: {"do_sample": false, "num_beams": 1}
+Output: that it can be used to power our homes and businesses.
+
+"We need to be able to use renewable energy to meet our energy needs. We need to be able to use renewable energy to meet our energy needs. We need to be able to use renewable energy to meet our energy needs. We need to be able to use renewable energy to meet our energy needs. We need to be able
+Time: 5.2475 seconds
+
+===========================================================================
+6. Beam Search | GPT-2
+Prompt: The importance of renewable energy is
+Settings: {"do_sample": false, "num_beams": 4, "early_stopping": true}
+Output: that it is a source of energy that can be used to power our homes and businesses. It is also a source of energy that can be used to power our homes and businesses. It is also a source of energy that can be used to power our homes and businesses. It is also a source of energy that can be used to power our homes and businesses. It is also a source of energy that
+Time: 11.3468 seconds
+
+===========================================================================
+6. Sampling | GPT-2
+Prompt: The importance of renewable energy is
+Settings: {"do_sample": true, "temperature": 0.8, "top_k": 50, "top_p": 0.95}
+Output: not just that you can turn a profit, but that you can cut greenhouse gas emissions."
+
+So, if we want to reduce emissions from power plants and power plants that use fossil fuels and provide energy to our world as a whole, we need to focus on the most basic things. The most basic thing is to clean energy. And it needs to be renewable.
+
+And that means renewable
+Time: 5.4695 seconds
+
+===========================================================================
+7. T5 generation | T5
+Prompt: Write a short paragraph about artificial intelligence.
+Settings: {"do_sample": false, "num_beams": 4}
+Output: artificial intelligence is a tool that can be used to measure the size of a person 's brain .
+Time: 1.5192 seconds
+
+===========================================================================
+7. T5 generation | T5
+Prompt: Write a short story about a robot learning to be a teacher.
+Settings: {"do_sample": false, "num_beams": 4}
+Output: The robot is learning to be a teacher. The robot is learning to be a teacher. The robot is learning to be a teacher. The robot is learning to be a teacher. The robot is learning to be a teacher. The robot is learning to be a teacher. The robot is learning to be a teacher. The robot is learning to be a teacher. The robot is learning to be a teacher. The robot is learning to be a teacher.
+Time: 4.5987 seconds
+
+===========================================================================
+7. T5 generation | T5
+Prompt: Explain the importance of renewable energy in two sentences.
+Settings: {"do_sample": false, "num_beams": 4}
+Output: Renewable energy is a renewable resource.
+Time: 0.5532 seconds
+
+===========================================================================
+7. T5 generation | T5
+Prompt: Write a short poem about the moon.
+Settings: {"do_sample": false, "num_beams": 4}
+Output: i love the moon i love the moon i love the moon i love the moon i love the moon i love the moon i love the moon i love the moon i love the moon i love the moon i love the moon i love the moon i love the moon i love the moon i love the moon i love the moon i love the moon i love the moon i love the moon i love the moon
+Time: 5.7527 seconds
+
+===========================================================================
+8. Summarization | T5
+Prompt: Summarize: Artificial intelligence is being adopted in hospitals to help doctors identify diseases. Machine learning models can analyze medical images and detect unusual patterns. These systems can support doctors but require careful validation and oversight.
+Settings: {"do_sample": false, "num_beams": 4}
+Output: Use machine learning to help doctors identify diseases.
+Time: 0.492 seconds
+
+===========================================================================
+8. Summarization | T5
+Prompt: Summarize: Solar panels convert sunlight into electricity. Wind turbines generate power from moving air. Both technologies reduce reliance on fossil fuels and can lower greenhouse gas emissions.
+Settings: {"do_sample": false, "num_beams": 4}
+Output: Use solar panels to generate electricity. Use wind turbines to generate electricity.
+Time: 0.9239 seconds
+
+===========================================================================
+8. Summarization | T5
+Prompt: Summarize: A research team developed a new battery that can store more energy than conventional batteries. The prototype charges faster and uses readily available materials. Further testing is needed before commercial production.
+Settings: {"do_sample": false, "num_beams": 4}
+Output: A new battery that can store more energy than conventional batteries has been developed.
+Time: 0.897 seconds
+
+===========================================================================
+9. Paraphrasing | T5
+Prompt: Paraphrase this sentence: Machine learning helps computers learn from data.
+Settings: {"do_sample": false, "num_beams": 4}
+Output: Machine learning helps computers learn from data.
+Time: 0.4537 seconds
+
+===========================================================================
+9. Paraphrasing | T5
+Prompt: Paraphrase this sentence: The students completed their assignments before the deadline.
+Settings: {"do_sample": false, "num_beams": 4}
+Output: The students completed their assignments before the deadline.
+Time: 0.4816 seconds
+
+===========================================================================
+9. Paraphrasing | T5
+Prompt: Paraphrase this sentence: Regular exercise improves physical and mental health.
+Settings: {"do_sample": false, "num_beams": 4}
+Output: Exercise improves physical and mental health.
+Time: 0.4531 seconds
+
+===========================================================================
+10. Question answering | T5
+Prompt: Answer the question: What is natural language processing?
+Settings: {"do_sample": false, "num_beams": 4}
+Output: natural language processing
+Time: 1.0569 seconds
+
+===========================================================================
+10. Question answering | T5
+Prompt: Answer the question: What is the capital of France?
+Settings: {"do_sample": false, "num_beams": 4}
+Output: london
+Time: 0.3104 seconds
+
+===========================================================================
+10. Question answering | T5
+Prompt: Answer the question: Who developed the theory of relativity?
+Settings: {"do_sample": false, "num_beams": 4}
+Output: george w. bush
+Time: 0.5502 seconds
+
+===========================================================================
+11. Positive generation | T5
+Prompt: Write one positive sentence about a new smartphone.
+Settings: {"do_sample": false, "num_beams": 4}
+Output: It's a smart phone. It's a smart phone. It's a smart phone. It's a smart phone. It's a smart phone. It's a smart phone. It's a smart phone. It's a smart phone. It's a smart phone. It's a smart phone. It's a smart phone. It's a smart phone. It's
+Time: 5.281 seconds
+
+===========================================================================
+11. Negative generation | T5
+Prompt: Write one negative sentence about a new smartphone.
+Settings: {"do_sample": false, "num_beams": 4}
+Output: I'm not sure if it's a good idea to buy a new phone or not. I'm not sure if it's a good idea to buy a new phone or not. I'm not sure if it's a good idea to buy a new phone or not. I'm not sure if it's a good idea to buy a new phone or not. I'm not sure if it
+Time: 4.5675 seconds
+
+===========================================================================
+11. Neutral generation | T5
+Prompt: Write one neutral sentence about a new smartphone.
+Settings: {"do_sample": false, "num_beams": 4}
+Output: A new smartphone has a lot of features.
+Time: 0.4944 seconds
+
+===========================================================================
+12. Model comparison | GPT-2
+Prompt: Write a short story about a robot.
+Settings: {"do_sample": false}
+Output: The robot is a robot that can do things like walk, talk, and talk to people. It can also do things like talk to people. It can also do things like talk to people. It can also do things like talk to people. It can also do things like talk to people. It can also do things like talk to people. It can also do things like talk to people
+Time: 4.6564 seconds
+
+===========================================================================
+12. Model comparison | T5
+Prompt: Write a short story about a robot.
+Settings: {"do_sample": false, "num_beams": 4}
+Output: The robot is a robot. It is a robot. It is a robot. It is a robot. It is a robot. It is a robot. It is a robot. It is a robot. It is a robot. It is a robot. It is a robot. It is a robot. It is a robot. It is a robot. It is a robot. It is a robot. It is
+Time: 5.2116 seconds
+
+===========================================================================
+12. Model comparison | GPT-2
+Prompt: Explain artificial intelligence in simple words.
+Settings: {"do_sample": false}
+Output: The first step is to understand the language.
+
+The second step is to understand the language.
+
+The third step is to understand the language.
+
+The fourth step is to understand the language.
+
+The fifth step is to understand the language.
+
+The sixth step is to understand the language.
+
+The seventh step is to understand the language.
+
+The
+Time: 4.5768 seconds
+
+===========================================================================
+12. Model comparison | T5
+Prompt: Explain artificial intelligence in simple words.
+Settings: {"do_sample": false, "num_beams": 4}
+Output: Artificial intelligence is an artificial intelligence.
+Time: 0.8108 seconds
+
+===========================================================================
+12. Model comparison | GPT-2
+Prompt: Write a sentence about space exploration.
+Settings: {"do_sample": false}
+Output: "I'm not going to say that I'm going to say that I'm going to say that I'm going to say that I'm going to say that I'm going to say that I'm going to say that I'm going to say that I'm going to say that I'm going to say that I'm going to say that I'm going to say that I'm going to
+Time: 5.0468 seconds
+
+===========================================================================
+12. Model comparison | T5
+Prompt: Write a sentence about space exploration.
+Settings: {"do_sample": false, "num_beams": 4}
+Output: a space exploration mission is underway .
+Time: 0.5726 seconds
+

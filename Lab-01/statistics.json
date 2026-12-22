@@ -1,0 +1,11 @@
+{
+    "Total Test Cases": 5,
+    "Total Original Words": 178,
+    "Total NLTK Final Words": 129,
+    "Total spaCy Final Words": 125,
+    "Average NLTK Reduction (%)": 27.31,
+    "Average spaCy Reduction (%)": 29.56,
+    "Average NLTK Time (ms)": 808.277,
+    "Average spaCy Time (ms)": 29.187,
+    "Total Named Entities": 10
+}

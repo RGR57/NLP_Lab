@@ -1,0 +1,10 @@
+{
+    "Total Cases": 5,
+    "Average Original Words": 72.6,
+    "Average Summary Words": 33.8,
+    "Average Word Reduction (%)": 53.31,
+    "Average ROUGE-1": 0.3293,
+    "Average ROUGE-2": 0.077,
+    "Average ROUGE-L": 0.2544,
+    "Average Generation Time (s)": 0.7071
+}
