@@ -1,0 +1,11 @@
+No,English,French Translation,Reference,Time (ms),BLEU Score,Word Count
+1,"Hello, how are you?","Bonjour, comment ça va ?","Bonjour, comment allez-vous ?",557.38,32.47,4
+2,I am learning artificial intelligence.,J'apprends l'intelligence artificielle.,J'apprends l'intelligence artificielle.,576.06,100.0,5
+3,Machine learning is an interesting subject.,L'apprentissage automatique est un sujet intéressant.,L'apprentissage automatique est un sujet intéressant.,589.63,100.0,6
+4,The weather is beautiful today.,Le temps est beau aujourd'hui.,Le temps est magnifique aujourd'hui.,522.2,37.99,5
+5,Natural language processing is useful.,Le traitement du langage naturel est utile.,Le traitement du langage naturel est utile.,580.51,100.0,5
+6,I am a student.,Je suis étudiant.,Je suis étudiant.,420.57,100.0,4
+7,The book is on the table.,Le livre est sur la table.,Le livre est sur la table.,572.73,100.0,6
+8,Technology is changing the world.,La technologie change le monde.,La technologie change le monde.,724.85,100.0,5
+9,I love reading books.,J'adore lire des livres.,J'aime lire des livres.,541.92,66.87,4
+10,"Good morning, my friend.","Bonjour, mon ami.","Bonjour, mon ami.",449.2,100.0,4

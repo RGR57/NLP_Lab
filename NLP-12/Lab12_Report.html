@@ -1,0 +1,215 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Lab 12 - Multimodal NLP</title>
+
+<style>
+body {
+    font-family: Arial, sans-serif;
+    max-width: 1000px;
+    margin: auto;
+    padding: 30px;
+    line-height: 1.7;
+    color: #222;
+}
+h1 {
+    text-align: center;
+    color: #17365d;
+}
+h2 {
+    color: #245580;
+    border-bottom: 2px solid #245580;
+}
+table {
+    border-collapse: collapse;
+    width: 100%;
+}
+th, td {
+    border: 1px solid #aaa;
+    padding: 10px;
+    text-align: left;
+}
+th {
+    background: #e6eef7;
+}
+img {
+    max-width: 100%;
+    margin: 12px 0;
+}
+</style>
+</head>
+
+<body>
+
+<h1>Lab 12: Multimodal NLP using CLIP</h1>
+
+<p><b>Name:</b> Rohan Govindaraju<br>
+<b>USN:</b> 1RUB26CSE0018<br>
+<b>Stream:</b> CSE-AI</p>
+
+<h2>1. Aim</h2>
+
+<p>
+To implement multimodal natural language processing using
+the pretrained CLIP model for image-text matching,
+zero-shot image classification and text-to-image retrieval.
+</p>
+
+<h2>2. Theory</h2>
+
+<p>
+Multimodal NLP combines multiple types of information,
+such as images and text. CLIP (Contrastive Language–Image
+Pre-training) uses an image encoder and a text encoder to
+represent both modalities in a shared embedding space.
+</p>
+
+<p>
+Matching image-text pairs generally receive higher
+similarity scores than unrelated pairs.
+</p>
+
+<h2>3. Model Architecture</h2>
+
+<pre>
+Image Input                 Text Input
+     |                           |
+Image Encoder               Text Encoder
+     |                           |
+Image Embedding             Text Embedding
+     |                           |
+     +-------------+-------------+
+                   |
+           Similarity Scores
+                   |
+           Best Matching Text
+</pre>
+
+<h2>4. Algorithm</h2>
+
+<ol>
+<li>Load the pretrained CLIP model.</li>
+<li>Load sample images and text descriptions.</li>
+<li>Preprocess images and tokenize text.</li>
+<li>Generate image and text embeddings.</li>
+<li>Compute image-text similarity logits.</li>
+<li>Apply softmax to obtain relative confidence scores.</li>
+<li>Select the description with the highest score.</li>
+<li>Perform text-to-image retrieval.</li>
+<li>Visualize the results.</li>
+</ol>
+
+<h2>5. Input Images</h2>
+
+<img src="01_input_images.png">
+
+<h2>6. Classification Results</h2>
+
+<table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>Image</th>
+      <th>Predicted Description</th>
+      <th>Confidence (%)</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Astronaut</td>
+      <td>A photo of an astronaut in a spacesuit</td>
+      <td>100.000000</td>
+    </tr>
+    <tr>
+      <td>Coffee</td>
+      <td>A photo of a cup of coffee</td>
+      <td>99.989998</td>
+    </tr>
+    <tr>
+      <td>Cat</td>
+      <td>A photo of a domestic cat</td>
+      <td>99.989998</td>
+    </tr>
+    <tr>
+      <td>Motorcycle</td>
+      <td>A photo of a motorcycle</td>
+      <td>99.970001</td>
+    </tr>
+    <tr>
+      <td>Rocket</td>
+      <td>A photo of a rocket launching</td>
+      <td>99.470001</td>
+    </tr>
+  </tbody>
+</table>
+
+<h2>7. Similarity Heatmap</h2>
+
+<img src="02_similarity_heatmap.png">
+
+<h2>8. Confidence Scores</h2>
+
+<img src="03_confidence_scores.png">
+
+<h2>9. Prediction Visualization</h2>
+
+<img src="04_predictions.png">
+
+<h2>10. Text-to-Image Retrieval</h2>
+
+<table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>Text Query</th>
+      <th>Retrieved Image</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>A photo of an astronaut in a spacesuit</td>
+      <td>Astronaut</td>
+    </tr>
+    <tr>
+      <td>A photo of a cup of coffee</td>
+      <td>Coffee</td>
+    </tr>
+    <tr>
+      <td>A photo of a domestic cat</td>
+      <td>Cat</td>
+    </tr>
+    <tr>
+      <td>A photo of a motorcycle</td>
+      <td>Motorcycle</td>
+    </tr>
+    <tr>
+      <td>A photo of a rocket launching</td>
+      <td>Rocket</td>
+    </tr>
+  </tbody>
+</table>
+
+<h2>11. Result</h2>
+
+<p>
+The pretrained CLIP model was successfully implemented
+for multimodal image-text matching, zero-shot image
+classification and text-to-image retrieval.
+</p>
+
+<h2>12. Conclusion</h2>
+
+<p>
+The experiment demonstrates how CLIP aligns visual and
+linguistic information in a shared embedding space.
+The model can classify images using natural language
+descriptions without task-specific training.
+</p>
+
+<p>
+The confidence scores represent relative probabilities
+among the supplied candidate descriptions.
+</p>
+
+</body>
+</html>
