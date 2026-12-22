@@ -8,15 +8,18 @@ The experiments cover text preprocessing, feature extraction, word embeddings, t
 
 | Lab | Experiment |
 |-----|------------|
-| Lab 1 | Introduction to NLP |
-| Lab 2 | Text Preprocessing |
-| Lab 3 | Tokenization, Stemming and Lemmatization |
-| Lab 4 | Stopword Removal and Text Normalization |
-| Lab 5 | Bag of Words, TF-IDF, Word2Vec and GloVe |
-| Lab 6 | Text Generation using GPT-2 and FLAN-T5 |
+| Lab 1 | Text Preprocessing using NLTK and spaCy |
+| Lab 2 | Classical and Distributed Word Representation Techniques  |
+| Lab 3 | Sequence Modelling for Sentiment Classification using LSTM or GRU  |
+| Lab 4 | CNN and Attention Mechanisms for Text Classification  |
+| Lab 5 | Fine Tuning BERT for Text Classification or Named Entity Recognition  |
+| Lab 6 | Language Generation using GPT 2 or T5  |
 | Lab 7 | Question Answering using Pretrained Transformers |
 | Lab 8 | Abstractive Text Summarization using BART |
-| Lab 9 | Text Preprocessing using NLTK and spaCy |
+| Lab 9 | Neural Machine Translation using MarianMT | Completed |
+| Lab 10 | Speech Recognition using Whisper | Completed |
+| Lab 11 | Text-to-Speech using SpeechT5 | Completed |
+| Lab 12 | Multimodal NLP using CLIP | Completed |
 
 ## 🛠️ Technologies Used
 
@@ -32,6 +35,7 @@ The experiments cover text preprocessing, feature extraction, word embeddings, t
 - Pandas
 - Matplotlib
 - Seaborn
+- Scikit-image
 
 ## 📂 Repository Structure
 
@@ -47,6 +51,9 @@ NLP_lab/
 ├── Lab_07/
 ├── Lab_08/
 ├── Lab_09/
+├── Lab_10/
+├── Lab_11/
+├── Lab_12/
 │
 └── README.md
 ```
